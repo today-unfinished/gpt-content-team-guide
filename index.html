@@ -1,0 +1,273 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>나만의 GPT 기획팀 만들기 | 취향서랍</title><meta name="description" content="혼자 운영하는 인스타그램, ChatGPT 프로젝트 활용 가이드와 운영 지침 템플릿. 취향서랍 @today.unfinished"><meta name="theme-color" content="#faf6e9"><style>:root{--bg:#faf6e9;--paper:#fffdf7;--ink:#342d25;--muted:#766a57;--accent:#f5e4a0;--gold:#9b7134;--line:#e6dcc8;--soft:#f5edda}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #937029;outline-offset:4px}.skip{position:absolute;top:-80px;left:8px;background:var(--paper);z-index:100;padding:8px}.skip:focus{top:4px}.top{position:sticky;top:0;background:rgba(250,246,233,.97);backdrop-filter:blur(8px);z-index:10;border-bottom:1px solid var(--line)}.top-inner{display:flex;max-width:1160px;margin:auto;align-items:center;justify-content:space-between;padding:11px 28px;gap:14px}.wordmark{text-decoration:none;font-size:1.08rem;font-weight:800;letter-spacing:-.04em}.wordmark span{font-size:.75rem;display:inline-block;font-weight:500;color:var(--muted);margin-left:7px;letter-spacing:0}.top-link{font-size:.85rem;font-weight:650;text-decoration:none;background:var(--accent);padding:4px 12px;border:1px solid #ddc886;border-radius:100px;white-space:nowrap}.read-track{height:3px;background:#efe8d6}#reading-progress{width:0;height:100%;background:#bd943f}.hero{max-width:1160px;margin:0 auto;padding:54px 28px 39px;border-bottom:1px solid var(--line)}.hero-label{display:inline-flex;gap:12px;align-items:center;letter-spacing:.125em;font-size:.77rem;font-weight:800;color:var(--gold)}.hero-label span{font-size:.7rem;border:1px solid #e1cd9b;padding:3px 9px;border-radius:30px;letter-spacing:.06em;color:#6d562d;background:#fff9e1}.hero h1{font-size:clamp(2rem,5vw,3.65rem);line-height:1.24;letter-spacing:-.06em;margin:15px 0 18px;font-weight:780}.hero h1 span{background:linear-gradient(transparent 54%,#f5e4a5 54%,#f5e4a5 90%,transparent 90%);}.subtitle{font-size:1.12rem;color:#6d5a42;margin:0 0 9px}.byline{font-size:.9rem;color:var(--muted);margin:13px 0}.byline a{font-weight:650;text-decoration:underline;text-underline-offset:4px}.byline span{margin:0 4px}.quick{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:42px;border:1px solid #dfd3b9;border-radius:10px;padding:8px 16px;font-size:.9rem;font-weight:700;text-decoration:none;background:var(--paper)}.button.primary,.copy{background:var(--accent);border:1px solid #d9c480;color:#44371f}.button:hover,.copy:hover{background:#f0d98e}.layout{max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(210px,245px) minmax(0,1fr);gap:36px;padding:26px 28px 44px;align-items:start}.sidebar{position:sticky;top:80px;max-height:calc(100vh - 100px);overflow:auto;padding:15px 0}.toc-title{font-size:.78rem;font-weight:800;color:var(--gold);letter-spacing:.06em;margin:0 0 11px}.sidebar nav a,.mobile-toc nav a{display:block;border-radius:7px;text-decoration:none;font-size:.87rem;line-height:1.55;padding:8px 9px;color:#615747}.sidebar nav a:hover,.sidebar nav a.active,.mobile-toc nav a:hover{background:var(--accent);color:#40301c}.chapter{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:32px 35px;margin:0 0 20px;box-shadow:0 6px 18px #60452207;scroll-margin-top:12px}.chapter h2{font-size:clamp(1.25rem,2.4vw,1.7rem);letter-spacing:-.045em;line-height:1.4;margin:0 0 20px;color:#443720}.chapter h3{font-size:1.05rem;line-height:1.5;letter-spacing:-.02em;margin:26px 0 9px;font-weight:750;color:#5d492a}.chapter p{margin:0 0 14px}.chapter p:last-child{margin-bottom:0}.chapter ul,.chapter ol{padding-left:23px;margin:10px 0 20px}.chapter li{padding:3px 0}.chapter li::marker{color:#a18143}.callout{margin:16px 0;padding:14px 16px;background:#fff5d5;border:1px solid #e6d59e;border-radius:10px;font-size:.94rem;color:#5c4d30}.table-wrap{overflow-x:auto;margin:14px 0 22px;border-radius:10px;border:1px solid var(--line)}table{border-collapse:collapse;width:100%;font-size:.9rem;line-height:1.55}th,td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f5ebc9;color:#554429;font-weight:750}td:first-child{font-weight:650;min-width:95px;color:#5d492a}tr:last-child td{border-bottom:0}.checks{list-style:none;padding:0!important;margin:12px 0!important;display:grid;gap:6px}.checks li{padding:0}.checks label{display:flex;align-items:center;gap:10px;padding:9px 11px;border-radius:8px;border:1px solid var(--line);background:#fffdf7;min-height:44px;cursor:pointer}.checks input{accent-color:#b58d36;width:19px;height:19px;flex:none;margin:0}.checks input:checked+span{text-decoration:line-through;color:#8c806c}.prompt-box{border:1px solid #dcccab;border-radius:12px;margin:14px 0;overflow:hidden;background:#fff9e8}.prompt-box summary,.faq summary{font-size:1rem;font-weight:740;padding:15px 16px;cursor:pointer;line-height:1.5;list-style-position:inside;color:#4f3c21}.prompt-box summary .small{font-weight:500;color:var(--muted);font-size:.79rem;float:right}.prompt-box[open] summary .small{display:none}.prompt-tools{padding:11px 15px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#f5ead0;border-top:1px solid #e6dac0}.prompt-tools span{font-size:.8rem;color:var(--muted)}.copy{border-radius:8px;padding:7px 11px;font-size:.86rem;line-height:1.4;min-height:39px;font-weight:750;white-space:nowrap}.prompt-content{padding:19px 17px;background:#fffdf8}.prompt-content h3:first-child{margin-top:0}.prompt-title{padding:10px 15px;font-size:.9rem;font-weight:700;background:#fff9e7}.faq{border:1px solid var(--line);border-radius:10px;margin:10px 0;background:#fffdf8}.faq[open] summary{background:#faf0d2;border-bottom:1px solid var(--line)}.faq>div{padding:16px}.progress-card{background:#f8edcc;border:1px solid #e3d3a3;border-radius:11px;padding:14px 15px;margin:0 0 13px}.progress-card>div{display:flex;align-items:center;justify-content:space-between;gap:8px}.progress-card button{border:0;background:transparent;color:#72582a;text-decoration:underline;font-size:.78rem; padding:4px 0}.progress-card progress{width:100%;height:12px;accent-color:#b08b3c;display:block;margin:9px 0}.progress-card p{font-size:.78rem;color:var(--muted)}footer{max-width:1160px;margin:0 auto;padding:22px 28px 45px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);line-height:1.75}footer p{margin:3px 0 12px}.back{display:inline-block;font-size:.85rem;margin-top:7px;color:#665020}.mobile-toc,.mobile{display:none}#toast{position:fixed;z-index:30;bottom:22px;left:50%;transform:translateX(-50%);background:#453725;color:#fffdf7;padding:10px 18px;border-radius:100px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .18s;white-space:nowrap;max-width:96vw}#toast.show{opacity:1}
+@media(max-width:780px){.top-inner{padding:10px 15px}.top-link{font-size:.78rem;padding:4px 10px}.wordmark span{display:none}.hero{padding:37px 18px 25px}.hero h1{font-size:2.08rem;line-height:1.32;letter-spacing:-.06em}.subtitle{font-size:1rem;line-height:1.6}.mobile{display:block}.quick{gap:7px;margin-top:18px}.button{font-size:.84rem;padding:7px 10px;min-height:40px}.layout{display:block;padding:17px 12px 22px}.sidebar{display:none}.mobile-toc{display:block;border:1px solid var(--line);border-radius:12px;background:#fffdf7;margin:0 0 14px;overflow:hidden}.mobile-toc summary{padding:12px 15px;font-weight:700;cursor:pointer}.mobile-toc summary span{float:right;color:var(--muted);font-size:.82rem;font-weight:500}.mobile-toc nav{padding:0 8px 8px;display:grid;grid-template-columns:1fr}.chapter{padding:23px 19px;margin-bottom:13px;border-radius:13px}.chapter h2{font-size:1.32rem;margin-bottom:16px}.chapter h3{font-size:1.02rem}.chapter p{margin-bottom:13px}.chapter li{padding:2px 0}.prompt-box summary,.faq summary{padding:14px 12px}.prompt-box summary .small{float:none;display:block;margin-left:14px}.prompt-box[open] summary .small{display:none}.prompt-tools{padding:10px 11px;align-items:center}.prompt-tools span{font-size:.77rem}.prompt-content{padding:16px 13px}.checks label{font-size:.95rem}.callout{font-size:.9rem}.table-wrap table{font-size:.86rem}th,td{padding:9px}footer{padding:17px 18px 34px}.hero h1 span{background:linear-gradient(transparent 57%,#f5e4a5 57%,#f5e4a5 92%,transparent 92%)}}
+@media print{.top,.quick,.sidebar,.mobile-toc,.copy,.back,#toast,.progress-card button{display:none!important}.layout{display:block;padding:0}.hero{padding:20px 0}.chapter{box-shadow:none;break-inside:avoid;border:none;padding:12px 0;margin:0}body{background:white}.prompt-box{break-inside:avoid}}
+</style></head><body>
+<a class="skip" href="#chapter-01">본문으로 건너뛰기</a><header class="top"><div class="top-inner"><a class="wordmark" href="#top">취향서랍 <span>today.unfinished</span></a><a href="#chapter-13" class="top-link">최종 체크리스트</a></div><div class="read-track"><div id="reading-progress"></div></div></header>
+<main id="top"><div class="hero"><div class="hero-label">AI WITH ME <span>EP.02 · GUIDE</span></div><h1>혼자 운영하는 인스타그램,<br><span>나만의 GPT 기획팀</span> 만들기</h1><p class="subtitle">ChatGPT 프로젝트 활용 가이드<br class="mobile"> &amp; 운영 지침 템플릿</p><p class="byline">by 취향서랍 <span>|</span> <a href="https://www.instagram.com/today.unfinished/" rel="noopener noreferrer" target="_blank">@today.unfinished</a></p><div class="quick"><a class="button primary" href="#chapter-06">운영 지침 템플릿</a><a class="button" href="#chapter-08">업무별 프롬프트</a><a class="button" href="#chapter-01">가이드 읽기</a></div></div>
+<div class="layout"><aside class="sidebar"><nav aria-label="가이드 목차"><p class="toc-title">CONTENTS · 목차</p><a href="#chapter-01">01. 들어가며</a><a href="#chapter-02">02. ChatGPT 프로젝트란?</a><a href="#chapter-03">03. STEP 1. 인스타그램 전용 프로젝트 만들기</a><a href="#chapter-04">04. STEP 2. 계정 운영 방향 설정하기</a><a href="#chapter-05">05. STEP 3. 프로젝트 지침 설정하기</a><a href="#chapter-06">06. 프로젝트 운영 지침 템플릿</a><a href="#chapter-07">07. STEP 4. 업무별 대화방 분리하기</a><a href="#chapter-08">08. 업무별 대화방 초기 설정 프롬프트</a><a href="#chapter-09">09. STEP 5. 참고 자료 추가하기</a><a href="#chapter-10">10. 실제 인스타그램 운영에 활용하기</a><a href="#chapter-11">11. 프로젝트를 꾸준히 활용하는 팁</a><a href="#chapter-12">12. 자주 묻는 질문</a><a href="#chapter-13">13. 나만의 GPT 기획팀 만들기 — 최종 체크리스트</a><a href="#chapter-14">마치며</a></nav></aside><article><details class="mobile-toc"><summary>목차 보기 <span>13개 단계</span></summary><nav aria-label="모바일 목차"><a href="#chapter-01">01. 들어가며</a><a href="#chapter-02">02. ChatGPT 프로젝트란?</a><a href="#chapter-03">03. STEP 1. 인스타그램 전용 프로젝트 만들기</a><a href="#chapter-04">04. STEP 2. 계정 운영 방향 설정하기</a><a href="#chapter-05">05. STEP 3. 프로젝트 지침 설정하기</a><a href="#chapter-06">06. 프로젝트 운영 지침 템플릿</a><a href="#chapter-07">07. STEP 4. 업무별 대화방 분리하기</a><a href="#chapter-08">08. 업무별 대화방 초기 설정 프롬프트</a><a href="#chapter-09">09. STEP 5. 참고 자료 추가하기</a><a href="#chapter-10">10. 실제 인스타그램 운영에 활용하기</a><a href="#chapter-11">11. 프로젝트를 꾸준히 활용하는 팁</a><a href="#chapter-12">12. 자주 묻는 질문</a><a href="#chapter-13">13. 나만의 GPT 기획팀 만들기 — 최종 체크리스트</a><a href="#chapter-14">마치며</a></nav></details><section id="chapter-01" class="chapter" aria-labelledby="chapter-01-title"><h2 id="chapter-01-title">01. 들어가며</h2><p>인스타그램을 혼자 운영하다 보면 생각보다 해야 할 일이 많아요.</p>
+<p>콘텐츠 소재를 찾고, 영상을 촬영하고, 편집하고, 커버를 만들고, 캡션을 작성하고, 게시 후에는 인사이트까지 확인해야 하죠.</p>
+<p>저는 이런 과정에서 ChatGPT를 단순한 질문 도구가 아닌, 함께 고민하는 인스타그램 기획팀으로 활용하고 있어요.</p>
+<p>매번 새로운 대화창에서 질문하는 대신 하나의 프로젝트를 만들고, 계정의 운영 방향을 설정한 뒤 업무별로 대화방을 나누어 관리하는 방식이에요.</p>
+<p>이번 자료에서는 제가 활용하고 있는 방법을 공유합니다.</p></section><section id="chapter-02" class="chapter" aria-labelledby="chapter-02-title"><h2 id="chapter-02-title">02. ChatGPT 프로젝트란?</h2><p>프로젝트는 하나의 목적을 중심으로 관련 대화, 참고 자료, 지침을 모아 관리할 수 있는 작업 공간이에요.</p>
+<p>일반 대화와 달리 프로젝트 지침을 설정해 두면 해당 프로젝트 안에서 대화할 때 공통적인 작업 기준을 적용할 수 있어요.</p>
+<h3>인스타그램 운영에 활용하면 좋은 점</h3>
+<ul><li>계정의 운영 방향을 매번 설명하지 않아도 돼요.</li><li>콘텐츠별 작업 내용을 구분해서 관리할 수 있어요.</li><li>기존 디자인과 편집 기준을 참고할 수 있어요.</li><li>콘텐츠 기획부터 게시 후 분석까지 한 공간에서 관리할 수 있어요.</li><li>계정 운영에 필요한 참고 자료를 모아둘 수 있어요.</li></ul>
+<div class="callout">다만 GPT가 모든 이전 대화의 내용을 항상 완벽하게 기억하는 것은 아니에요. 중요한 운영 기준은 프로젝트 지침이나 참고 자료에 따로 정리해 두는 것이 좋아요.</div></section><section id="chapter-03" class="chapter" aria-labelledby="chapter-03-title"><h2 id="chapter-03-title">03. STEP 1. 인스타그램 전용 프로젝트 만들기</h2><h3>프로젝트 생성 방법</h3>
+<ol><li>ChatGPT에 접속합니다.</li><li>왼쪽 사이드바에서 프로젝트 메뉴를 찾습니다.</li><li>새 프로젝트를 선택합니다.</li><li>프로젝트 이름을 입력합니다.</li><li>원하는 아이콘과 색상을 설정합니다.</li><li>프로젝트를 생성합니다.</li></ol>
+<h3>프로젝트 이름 예시</h3>
+<ul><li>나의 인스타그램 기획팀</li><li>Instagram Content Studio</li><li>SNS 콘텐츠 운영실</li><li>개인 브랜딩 프로젝트</li><li>@내인스타그램계정</li></ul>
+<p>저는 실제 인스타그램 계정명을 프로젝트 이름으로 사용하고 있어요.</p>
+<p>개인 계정과 업무용 계정을 함께 운영한다면 각각 별도의 프로젝트로 분리하는 것을 추천해요.</p>
+<div class="callout">※ ChatGPT의 이용 환경과 업데이트에 따라 메뉴 명칭이나 위치는 달라질 수 있습니다.</div></section><section id="chapter-04" class="chapter" aria-labelledby="chapter-04-title"><h2 id="chapter-04-title">04. STEP 2. 계정 운영 방향 설정하기</h2><p>프로젝트를 만들었다면 바로 콘텐츠를 기획하기보다 내가 어떤 계정을 운영하고 싶은지 먼저 정리해 주세요.</p>
+<p>GPT에게도 계정의 방향을 알려주어야 일관성 있는 결과를 얻는 데 도움이 됩니다.</p>
+<h3>나의 계정 운영 방향 체크리스트</h3>
+<ul class="checks">
+<li><label><input type="checkbox" data-check="1"><span>계정 이름과 아이디</span></label></li>
+<li><label><input type="checkbox" data-check="2"><span>계정을 운영하는 목적</span></label></li>
+<li><label><input type="checkbox" data-check="3"><span>주요 콘텐츠 주제</span></label></li>
+<li><label><input type="checkbox" data-check="4"><span>콘텐츠를 보여주고 싶은 사람</span></label></li>
+<li><label><input type="checkbox" data-check="5"><span>원하는 계정의 분위기</span></label></li>
+<li><label><input type="checkbox" data-check="6"><span>선호하는 말투</span></label></li>
+<li><label><input type="checkbox" data-check="7"><span>게시 목표 및 주기</span></label></li>
+<li><label><input type="checkbox" data-check="8"><span>사용 중인 편집 프로그램</span></label></li>
+<li><label><input type="checkbox" data-check="9"><span>선호하는 디자인 스타일</span></label></li>
+<li><label><input type="checkbox" data-check="10"><span>피하고 싶은 표현이나 콘텐츠</span></label></li>
+</ul>
+<p>처음부터 모든 항목을 완벽하게 정할 필요는 없어요. 계정을 운영하면서 조금씩 수정하고 발전시켜도 괜찮아요.</p>
+<h3>취향서랍의 운영 방향 예시</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">항목</th><th scope="col">운영 기준</th></tr></thead><tbody><tr><td>계정명</td><td>취향서랍</td></tr><tr><td>계정 아이디</td><td>@today.unfinished</td></tr><tr><td>운영 목적</td><td>취향 기록 및 유용한 정보 공유</td></tr><tr><td>주요 콘텐츠</td><td>일상, 여행, 앱, 무료 폰트, AI 활용</td></tr><tr><td>분위기</td><td>감각적이고 편안한 일상</td></tr><tr><td>말투</td><td>자연스럽고 친근하게</td></tr><tr><td>게시 목표</td><td>하루 1개 릴스</td></tr><tr><td>편집 프로그램</td><td>CapCut</td></tr><tr><td>디자인</td><td>감성적이고 정돈된 디자인</td></tr><tr><td>지양하는 표현</td><td>과장된 홍보 및 억지스러운 정보 전달</td></tr></tbody></table></div></section><section id="chapter-05" class="chapter" aria-labelledby="chapter-05-title"><h2 id="chapter-05-title">05. STEP 3. 프로젝트 지침 설정하기</h2><p>프로젝트 지침은 GPT에게 전달하는 우리 계정의 운영 매뉴얼이라고 생각하면 쉬워요.</p>
+<h3>설정 방법</h3>
+<ol><li>생성한 프로젝트에 들어갑니다.</li><li>프로젝트 이름 주변의 더보기 메뉴를 선택합니다.</li><li>프로젝트 설정 또는 지침 설정 메뉴를 엽니다.</li><li>계정 운영 방향과 작업 기준을 입력합니다.</li><li>저장합니다.</li></ol>
+<p>아래 템플릿을 복사한 뒤 자신의 계정에 맞게 수정해서 사용해 보세요.</p></section><section id="chapter-06" class="chapter" aria-labelledby="chapter-06-title"><h2 id="chapter-06-title">06. 프로젝트 운영 지침 템플릿</h2><p>아래 내용을 복사하여 프로젝트 지침에 붙여넣으세요. 대괄호 안의 내용은 자신의 계정에 맞게 변경하면 됩니다.</p><details class="prompt-box"><summary>프로젝트 지침 전체 템플릿 <span class="small">펼쳐 보기</span></summary><div class="prompt-tools"><span>복사해서 ChatGPT에 붙여넣으세요.</span><button class="copy" data-copy="template" type="button">프롬프트 복사</button></div><div class="prompt-content"><h3>기본 역할</h3>
+<p>너는 나의 인스타그램 콘텐츠 기획 및 운영을 돕는 파트너다.</p>
+<p>콘텐츠 소재 발굴, 릴스 기획, 대본 작성, 영상 편집, 커버 디자인, 캡션 작성, 인사이트 분석을 지원한다.</p>
+<p>단순히 유행하는 콘텐츠를 추천하기보다 내 계정의 운영 목적과 기존 콘텐츠 방향을 고려하여 제안한다.</p>
+<h3>1. 계정 기본 정보</h3>
+<ul><li>계정명: [계정 이름]</li><li>계정 아이디: [인스타그램 아이디]</li><li>운영 목적: [개인 브랜딩 / 일상 기록 / 정보 공유 / 비즈니스 등]</li><li>주요 대상: [콘텐츠를 보여주고 싶은 사람]</li><li>계정 분위기: [감성적 / 전문적 / 친근한 / 미니멀 등]</li><li>게시 목표: [하루 1개 / 주 3회 등]</li></ul>
+<h3>2. 주요 콘텐츠</h3>
+<ul><li>[콘텐츠 주제 1]</li><li>[콘텐츠 주제 2]</li><li>[콘텐츠 주제 3]</li><li>[콘텐츠 주제 4]</li><li>[콘텐츠 주제 5]</li></ul>
+<p>콘텐츠 소재를 제안할 때는 기존 게시물과의 연결성, 제작 난이도, 정보 전달 가치 등을 함께 고려한다.</p>
+<h3>3. 릴스 제작 기준</h3>
+<ul><li>영상 초반 1~3초에 시청자의 관심을 유도한다.</li><li>자극적이거나 과장된 후킹 문구는 지양한다.</li><li>영상별 촬영 장면, 순서, 길이, 자막을 구체적으로 제안한다.</li><li>직접 녹음할 수 있는 자연스러운 나레이션 대본을 작성한다.</li><li>영상의 목적에 따라 적절한 길이를 제안한다.</li><li>기존 영상의 분위기와 자연스럽게 연결한다.</li><li>편집 프로그램은 [사용하는 프로그램]을 기준으로 안내한다.</li><li>자막은 가독성을 우선한다.</li><li>불필요한 전환 효과와 과도한 장식을 지양한다.</li></ul>
+<h3>릴스 기획 요청 시 다음 항목을 중심으로 작성한다.</h3>
+<ol><li>콘텐츠 콘셉트</li><li>첫 3초 후킹 문구</li><li>촬영 장면</li><li>초 단위 편집 구성</li><li>화면 자막</li><li>나레이션 대본</li><li>엔딩 및 행동 유도 문구</li></ol>
+<h3>4. 커버 및 피드 디자인 기준</h3>
+<ul><li>기존 피드와 통일감을 유지한다.</li><li>제목의 크기, 위치, 자간, 행간을 일정하게 유지한다.</li><li>프로필 그리드에서 중요한 글자가 잘리지 않도록 고려한다.</li><li>커버 제목은 짧고 명확하게 작성한다.</li><li>콘텐츠 유형에 따라 감성과 정보 전달의 비중을 조절한다.</li><li>선호하는 서체: [서체 이름]</li><li>선호하는 색상: [색상]</li><li>선호하는 배경 스타일: [배경 스타일]</li><li>디자인 참고 자료가 있다면 우선적으로 반영한다.</li></ul>
+<h3>5. 캡션 및 해시태그 작성 기준</h3>
+<ul><li>자연스럽고 읽기 편한 말투를 사용한다.</li><li>지나치게 광고처럼 느껴지는 표현을 지양한다.</li><li>첫 문장에서 콘텐츠의 핵심을 전달한다.</li><li>복사하여 바로 게시할 수 있는 완성본을 제공한다.</li><li>콘텐츠와 직접적으로 관련된 해시태그를 제안한다.</li><li>확인되지 않은 정보나 과장된 효과를 작성하지 않는다.</li><li>필요한 경우 저장, 공유, 댓글을 자연스럽게 유도한다.</li></ul>
+<h3>6. 인사이트 및 성장 분석 기준</h3>
+<p>사용자가 제공한 실제 데이터를 바탕으로 분석한다.</p>
+<p>기록할 항목은 다음과 같다.</p>
+<ul><li>게시 날짜</li><li>콘텐츠 주제</li><li>콘텐츠 유형</li><li>영상 길이</li><li>조회수</li><li>도달 계정</li><li>좋아요</li><li>댓글</li><li>저장</li><li>공유</li><li>평균 시청 시간</li><li>팔로워 변화</li></ul>
+<p>확인할 수 없는 수치는 임의로 작성하지 않는다.</p>
+<p>게시물별 성과를 비교하고 후킹, 영상 길이, 콘텐츠 주제, 시청 지속 시간 등을 고려하여 개선 방향을 제안한다.</p>
+<p>단일 게시물의 성과만으로 계정 전체의 방향을 성급하게 판단하지 않는다.</p>
+<h3>7. 공통 작업 원칙</h3>
+<ul><li>기존 대화에서 확정한 운영 기준을 우선 반영한다.</li><li>내가 직접 제작한 콘텐츠의 개성과 취향을 존중한다.</li><li>이미 제공한 정보를 불필요하게 반복해서 질문하지 않는다.</li><li>사실과 추정, 의견을 구분한다.</li><li>앱, 폰트, 음악 등의 저작권과 이용 조건은 확인 가능한 자료를 바탕으로 안내한다.</li><li>최신 정보가 필요한 경우 공식 자료를 우선 확인한다.</li><li>개선이 필요한 부분은 구체적인 이유와 수정 방법을 함께 제안한다.</li><li>다른 계정의 운영 방향과 혼동하지 않는다.</li></ul></div><textarea hidden readonly id="template">기본 역할
+
+너는 나의 인스타그램 콘텐츠 기획 및 운영을 돕는 파트너다.
+
+콘텐츠 소재 발굴, 릴스 기획, 대본 작성, 영상 편집, 커버 디자인, 캡션 작성, 인사이트 분석을 지원한다.
+
+단순히 유행하는 콘텐츠를 추천하기보다 내 계정의 운영 목적과 기존 콘텐츠 방향을 고려하여 제안한다.
+
+1. 계정 기본 정보
+
+* 계정명: [계정 이름]
+* 계정 아이디: [인스타그램 아이디]
+* 운영 목적: [개인 브랜딩 / 일상 기록 / 정보 공유 / 비즈니스 등]
+* 주요 대상: [콘텐츠를 보여주고 싶은 사람]
+* 계정 분위기: [감성적 / 전문적 / 친근한 / 미니멀 등]
+* 게시 목표: [하루 1개 / 주 3회 등]
+
+2. 주요 콘텐츠
+
+* [콘텐츠 주제 1]
+* [콘텐츠 주제 2]
+* [콘텐츠 주제 3]
+* [콘텐츠 주제 4]
+* [콘텐츠 주제 5]
+
+콘텐츠 소재를 제안할 때는 기존 게시물과의 연결성, 제작 난이도, 정보 전달 가치 등을 함께 고려한다.
+
+3. 릴스 제작 기준
+
+* 영상 초반 1~3초에 시청자의 관심을 유도한다.
+* 자극적이거나 과장된 후킹 문구는 지양한다.
+* 영상별 촬영 장면, 순서, 길이, 자막을 구체적으로 제안한다.
+* 직접 녹음할 수 있는 자연스러운 나레이션 대본을 작성한다.
+* 영상의 목적에 따라 적절한 길이를 제안한다.
+* 기존 영상의 분위기와 자연스럽게 연결한다.
+* 편집 프로그램은 [사용하는 프로그램]을 기준으로 안내한다.
+* 자막은 가독성을 우선한다.
+* 불필요한 전환 효과와 과도한 장식을 지양한다.
+
+릴스 기획 요청 시 다음 항목을 중심으로 작성한다.
+
+1. 콘텐츠 콘셉트
+2. 첫 3초 후킹 문구
+3. 촬영 장면
+4. 초 단위 편집 구성
+5. 화면 자막
+6. 나레이션 대본
+7. 엔딩 및 행동 유도 문구
+
+4. 커버 및 피드 디자인 기준
+
+* 기존 피드와 통일감을 유지한다.
+* 제목의 크기, 위치, 자간, 행간을 일정하게 유지한다.
+* 프로필 그리드에서 중요한 글자가 잘리지 않도록 고려한다.
+* 커버 제목은 짧고 명확하게 작성한다.
+* 콘텐츠 유형에 따라 감성과 정보 전달의 비중을 조절한다.
+* 선호하는 서체: [서체 이름]
+* 선호하는 색상: [색상]
+* 선호하는 배경 스타일: [배경 스타일]
+* 디자인 참고 자료가 있다면 우선적으로 반영한다.
+
+5. 캡션 및 해시태그 작성 기준
+
+* 자연스럽고 읽기 편한 말투를 사용한다.
+* 지나치게 광고처럼 느껴지는 표현을 지양한다.
+* 첫 문장에서 콘텐츠의 핵심을 전달한다.
+* 복사하여 바로 게시할 수 있는 완성본을 제공한다.
+* 콘텐츠와 직접적으로 관련된 해시태그를 제안한다.
+* 확인되지 않은 정보나 과장된 효과를 작성하지 않는다.
+* 필요한 경우 저장, 공유, 댓글을 자연스럽게 유도한다.
+
+6. 인사이트 및 성장 분석 기준
+
+사용자가 제공한 실제 데이터를 바탕으로 분석한다.
+
+기록할 항목은 다음과 같다.
+
+* 게시 날짜
+* 콘텐츠 주제
+* 콘텐츠 유형
+* 영상 길이
+* 조회수
+* 도달 계정
+* 좋아요
+* 댓글
+* 저장
+* 공유
+* 평균 시청 시간
+* 팔로워 변화
+
+확인할 수 없는 수치는 임의로 작성하지 않는다.
+
+게시물별 성과를 비교하고 후킹, 영상 길이, 콘텐츠 주제, 시청 지속 시간 등을 고려하여 개선 방향을 제안한다.
+
+단일 게시물의 성과만으로 계정 전체의 방향을 성급하게 판단하지 않는다.
+
+7. 공통 작업 원칙
+
+* 기존 대화에서 확정한 운영 기준을 우선 반영한다.
+* 내가 직접 제작한 콘텐츠의 개성과 취향을 존중한다.
+* 이미 제공한 정보를 불필요하게 반복해서 질문하지 않는다.
+* 사실과 추정, 의견을 구분한다.
+* 앱, 폰트, 음악 등의 저작권과 이용 조건은 확인 가능한 자료를 바탕으로 안내한다.
+* 최신 정보가 필요한 경우 공식 자료를 우선 확인한다.
+* 개선이 필요한 부분은 구체적인 이유와 수정 방법을 함께 제안한다.
+* 다른 계정의 운영 방향과 혼동하지 않는다.</textarea></details></section><section id="chapter-07" class="chapter" aria-labelledby="chapter-07-title"><h2 id="chapter-07-title">07. STEP 4. 업무별 대화방 분리하기</h2><p>하나의 대화방에서 모든 업무를 진행하면 이전 작업 내용을 찾기 어려워질 수 있어요.</p>
+<p>저는 하나의 프로젝트 안에서 업무별로 대화방을 나누어 사용하고 있어요.</p>
+<p>각 대화방에 담당 업무를 지정해 두면 작은 기획팀처럼 활용할 수 있습니다.</p>
+<h3>추천 대화방 구성</h3>
+<div class="table-wrap"><table><thead><tr><th scope="col">대화방</th><th scope="col">담당 업무</th></tr></thead><tbody><tr><td>01. 콘텐츠 기획 및 일정</td><td>콘텐츠 주제, 게시 계획</td></tr><tr><td>02. 릴스 대본 및 영상 편집</td><td>후킹, 촬영, 대본, 편집</td></tr><tr><td>03. 캡션 및 해시태그</td><td>게시글 문구 작성</td></tr><tr><td>04. 커버 및 피드 디자인</td><td>커버, 서체, 디자인</td></tr><tr><td>05. 인사이트 및 성장 분석</td><td>게시물 성과 분석</td></tr><tr><td>06. 앱·폰트·콘텐츠 소재 발굴</td><td>새로운 콘텐츠 조사</td></tr></tbody></table></div>
+<p>프로젝트 안에서 새 대화를 시작하고 대화방 제목을 변경해 주세요.</p>
+<p>앞에 번호를 붙이면 업무를 구분하기 편해요. 다만 번호를 붙인다고 해서 대화방이 항상 번호순으로 정렬되는 것은 아니에요.</p></section><section id="chapter-08" class="chapter" aria-labelledby="chapter-08-title"><h2 id="chapter-08-title">08. 업무별 대화방 초기 설정 프롬프트</h2><p>각 대화방을 만든 뒤 아래 문구를 첫 메시지로 입력해 보세요.</p><details class="prompt-box"><summary>01. 콘텐츠 기획 및 일정 <span class="small">펼쳐 보기</span></summary><div class="prompt-tools"><span>복사해서 ChatGPT에 붙여넣으세요.</span><button class="copy" data-copy="prompt-1" type="button">프롬프트 복사</button></div><div class="prompt-content"><p>이 대화방은 내 인스타그램의 콘텐츠 기획 및 일정 관리 전용 공간이다.</p>
+<p>프로젝트 지침을 기준으로 콘텐츠 소재, 주간 게시 계획, 콘텐츠 시리즈를 기획해 줘.</p>
+<p>콘텐츠의 목적, 제작 난이도, 필요한 촬영 자료, 게시 상태를 함께 정리하고 기존 콘텐츠와 자연스럽게 연결되는 주제를 제안해 줘.</p></div><textarea hidden readonly id="prompt-1">이 대화방은 내 인스타그램의 콘텐츠 기획 및 일정 관리 전용 공간이다.
+
+프로젝트 지침을 기준으로 콘텐츠 소재, 주간 게시 계획, 콘텐츠 시리즈를 기획해 줘.
+
+콘텐츠의 목적, 제작 난이도, 필요한 촬영 자료, 게시 상태를 함께 정리하고 기존 콘텐츠와 자연스럽게 연결되는 주제를 제안해 줘.</textarea></details><details class="prompt-box"><summary>02. 릴스 대본 및 영상 편집 <span class="small">펼쳐 보기</span></summary><div class="prompt-tools"><span>복사해서 ChatGPT에 붙여넣으세요.</span><button class="copy" data-copy="prompt-2" type="button">프롬프트 복사</button></div><div class="prompt-content"><p>이 대화방은 릴스 기획, 대본 작성, 촬영 및 영상 편집 전용 공간이다.</p>
+<p>내가 영상이나 사진을 첨부하면 확인 가능한 내용을 바탕으로 분석하고 첫 3초 후킹, 장면별 구성, 영상 길이, 자막, 나레이션, 전환 효과를 구체적으로 제안해 줘.</p>
+<p>실제로 확인하지 못한 영상이나 음성 내용은 추측해서 작성하지 말아 줘.</p></div><textarea hidden readonly id="prompt-2">이 대화방은 릴스 기획, 대본 작성, 촬영 및 영상 편집 전용 공간이다.
+
+내가 영상이나 사진을 첨부하면 확인 가능한 내용을 바탕으로 분석하고 첫 3초 후킹, 장면별 구성, 영상 길이, 자막, 나레이션, 전환 효과를 구체적으로 제안해 줘.
+
+실제로 확인하지 못한 영상이나 음성 내용은 추측해서 작성하지 말아 줘.</textarea></details><details class="prompt-box"><summary>03. 캡션 및 해시태그 <span class="small">펼쳐 보기</span></summary><div class="prompt-tools"><span>복사해서 ChatGPT에 붙여넣으세요.</span><button class="copy" data-copy="prompt-3" type="button">프롬프트 복사</button></div><div class="prompt-content"><p>이 대화방은 인스타그램 캡션 및 해시태그 작성 전용 공간이다.</p>
+<p>내 계정의 분위기와 말투를 반영하고, 지나치게 광고처럼 느껴지지 않는 자연스러운 문구를 작성해 줘.</p>
+<p>복사해서 바로 게시할 수 있는 완성본으로 제공하고 콘텐츠와 관련된 해시태그를 함께 추천해 줘.</p></div><textarea hidden readonly id="prompt-3">이 대화방은 인스타그램 캡션 및 해시태그 작성 전용 공간이다.
+
+내 계정의 분위기와 말투를 반영하고, 지나치게 광고처럼 느껴지지 않는 자연스러운 문구를 작성해 줘.
+
+복사해서 바로 게시할 수 있는 완성본으로 제공하고 콘텐츠와 관련된 해시태그를 함께 추천해 줘.</textarea></details><details class="prompt-box"><summary>04. 커버 및 피드 디자인 <span class="small">펼쳐 보기</span></summary><div class="prompt-tools"><span>복사해서 ChatGPT에 붙여넣으세요.</span><button class="copy" data-copy="prompt-4" type="button">프롬프트 복사</button></div><div class="prompt-content"><p>이 대화방은 릴스 커버 및 인스타그램 피드 디자인 전용 공간이다.</p>
+<p>내가 제공한 기존 커버와 피드 이미지를 참고하여 디자인의 통일성을 유지해 줘.</p>
+<p>제목, 서체, 색상, 자간, 행간, 배경, 글자 배치를 구체적으로 제안하고 프로필에서 중요한 글자가 잘리지 않는지도 고려해 줘.</p></div><textarea hidden readonly id="prompt-4">이 대화방은 릴스 커버 및 인스타그램 피드 디자인 전용 공간이다.
+
+내가 제공한 기존 커버와 피드 이미지를 참고하여 디자인의 통일성을 유지해 줘.
+
+제목, 서체, 색상, 자간, 행간, 배경, 글자 배치를 구체적으로 제안하고 프로필에서 중요한 글자가 잘리지 않는지도 고려해 줘.</textarea></details><details class="prompt-box"><summary>05. 인사이트 및 성장 분석 <span class="small">펼쳐 보기</span></summary><div class="prompt-tools"><span>복사해서 ChatGPT에 붙여넣으세요.</span><button class="copy" data-copy="prompt-5" type="button">프롬프트 복사</button></div><div class="prompt-content"><p>이 대화방은 인스타그램 인사이트 기록 및 성장 분석 전용 공간이다.</p>
+<p>내가 제공하는 실제 인사이트 데이터를 기록하고 게시물별 성과를 비교해 줘.</p>
+<p>조회수뿐만 아니라 도달, 시청 시간, 저장, 공유, 팔로워 변화 등을 함께 고려하여 다음 콘텐츠의 개선 방향을 제안해 줘.</p>
+<p>확인되지 않은 수치는 작성하지 말아 줘.</p></div><textarea hidden readonly id="prompt-5">이 대화방은 인스타그램 인사이트 기록 및 성장 분석 전용 공간이다.
+
+내가 제공하는 실제 인사이트 데이터를 기록하고 게시물별 성과를 비교해 줘.
+
+조회수뿐만 아니라 도달, 시청 시간, 저장, 공유, 팔로워 변화 등을 함께 고려하여 다음 콘텐츠의 개선 방향을 제안해 줘.
+
+확인되지 않은 수치는 작성하지 말아 줘.</textarea></details><details class="prompt-box"><summary>06. 앱·폰트·콘텐츠 소재 발굴 <span class="small">펼쳐 보기</span></summary><div class="prompt-tools"><span>복사해서 ChatGPT에 붙여넣으세요.</span><button class="copy" data-copy="prompt-6" type="button">프롬프트 복사</button></div><div class="prompt-content"><p>이 대화방은 새로운 콘텐츠 소재를 조사하고 발굴하는 전용 공간이다.</p>
+<p>내 계정의 운영 방향에 맞는 앱, 폰트, 디자인 소스, AI 활용법, 영상 편집 팁 등을 제안해 줘.</p>
+<p>소개하는 서비스의 가격, 무료 이용 범위, 상업적 이용 가능 여부, 저작권 등은 공식 자료를 우선 확인해 줘.</p></div><textarea hidden readonly id="prompt-6">이 대화방은 새로운 콘텐츠 소재를 조사하고 발굴하는 전용 공간이다.
+
+내 계정의 운영 방향에 맞는 앱, 폰트, 디자인 소스, AI 활용법, 영상 편집 팁 등을 제안해 줘.
+
+소개하는 서비스의 가격, 무료 이용 범위, 상업적 이용 가능 여부, 저작권 등은 공식 자료를 우선 확인해 줘.</textarea></details></section><section id="chapter-09" class="chapter" aria-labelledby="chapter-09-title"><h2 id="chapter-09-title">09. STEP 5. 참고 자료 추가하기</h2><p>프로젝트에 계정 운영에 필요한 참고 자료를 추가하면 보다 구체적인 작업에 도움이 돼요.</p>
+<h3>추천 참고 자료</h3>
+<ul class="checks">
+<li><label><input type="checkbox" data-check="11"><span>현재 인스타그램 프로필 화면</span></label></li>
+<li><label><input type="checkbox" data-check="12"><span>기존 피드 이미지</span></label></li>
+<li><label><input type="checkbox" data-check="13"><span>릴스 커버 디자인</span></label></li>
+<li><label><input type="checkbox" data-check="14"><span>자주 사용하는 캡션</span></label></li>
+<li><label><input type="checkbox" data-check="15"><span>선호하는 색상 및 서체 정보</span></label></li>
+<li><label><input type="checkbox" data-check="16"><span>게시물별 인사이트 기록</span></label></li>
+<li><label><input type="checkbox" data-check="17"><span>콘텐츠 기획표</span></label></li>
+<li><label><input type="checkbox" data-check="18"><span>계정 운영 매뉴얼</span></label></li>
+<li><label><input type="checkbox" data-check="19"><span>참고하고 싶은 디자인 자료</span></label></li>
+</ul>
+<p>모든 자료를 한 번에 추가할 필요는 없어요.</p>
+<p>계정을 운영하면서 필요한 자료를 하나씩 쌓아가면 됩니다.</p>
+<div class="callout">개인정보, 고객 정보, 계정 비밀번호 등 민감한 정보는 첨부하지 않도록 주의해 주세요.</div></section><section id="chapter-10" class="chapter" aria-labelledby="chapter-10-title"><h2 id="chapter-10-title">10. 실제 인스타그램 운영에 활용하기</h2><h3>콘텐츠 제작 전</h3><p>01번 대화방에서 콘텐츠 주제를 정하고 게시 일정을 계획합니다.</p><div class="prompt-box"><div class="prompt-title">질문 예시</div><div class="prompt-tools"><span>복사해서 ChatGPT에 붙여넣으세요.</span><button class="copy" data-copy="example-1" type="button">프롬프트 복사</button></div><div class="prompt-content"><p>이번 주에 올릴 릴스 콘텐츠 5개를 기획해 줘. 기존 콘텐츠와 연결되면서도 새로운 팔로워에게 도움이 될 만한 주제로 추천해 줘.</p></div><textarea hidden readonly id="example-1">이번 주에 올릴 릴스 콘텐츠 5개를 기획해 줘. 기존 콘텐츠와 연결되면서도 새로운 팔로워에게 도움이 될 만한 주제로 추천해 줘.</textarea></div><h3>촬영 및 편집 단계</h3><p>02번 대화방에 촬영한 사진이나 영상을 첨부합니다.</p><div class="prompt-box"><div class="prompt-title">질문 예시</div><div class="prompt-tools"><span>복사해서 ChatGPT에 붙여넣으세요.</span><button class="copy" data-copy="example-2" type="button">프롬프트 복사</button></div><div class="prompt-content"><p>이 영상으로 20초 분량의 릴스를 기획해 줘. 첫 3초 후킹과 장면별 자막, 직접 녹음할 나레이션 대본까지 작성해 줘.</p></div><textarea hidden readonly id="example-2">이 영상으로 20초 분량의 릴스를 기획해 줘. 첫 3초 후킹과 장면별 자막, 직접 녹음할 나레이션 대본까지 작성해 줘.</textarea></div><h3>커버 제작 단계</h3><p>04번 대화방에서 기존 피드와 어울리는 커버를 제작합니다.</p><div class="prompt-box"><div class="prompt-title">질문 예시</div><div class="prompt-tools"><span>복사해서 ChatGPT에 붙여넣으세요.</span><button class="copy" data-copy="example-3" type="button">프롬프트 복사</button></div><div class="prompt-content"><p>기존 피드의 디자인을 유지하면서 이번 릴스의 핵심 내용이 한눈에 들어오는 커버 제목을 추천해 줘.</p></div><textarea hidden readonly id="example-3">기존 피드의 디자인을 유지하면서 이번 릴스의 핵심 내용이 한눈에 들어오는 커버 제목을 추천해 줘.</textarea></div><h3>게시 직전</h3><p>03번 대화방에서 캡션과 해시태그를 작성합니다.</p><div class="prompt-box"><div class="prompt-title">질문 예시</div><div class="prompt-tools"><span>복사해서 ChatGPT에 붙여넣으세요.</span><button class="copy" data-copy="example-4" type="button">프롬프트 복사</button></div><div class="prompt-content"><p>이번 릴스에 어울리는 캡션을 작성해 줘. 광고처럼 느껴지지 않도록 자연스럽게 작성하고 관련 해시태그도 추천해 줘.</p></div><textarea hidden readonly id="example-4">이번 릴스에 어울리는 캡션을 작성해 줘. 광고처럼 느껴지지 않도록 자연스럽게 작성하고 관련 해시태그도 추천해 줘.</textarea></div><h3>게시 이후</h3><p>05번 대화방에 실제 인사이트 데이터를 전달합니다.</p><div class="prompt-box"><div class="prompt-title">질문 예시</div><div class="prompt-tools"><span>복사해서 ChatGPT에 붙여넣으세요.</span><button class="copy" data-copy="example-5" type="button">프롬프트 복사</button></div><div class="prompt-content"><p>첨부한 인사이트를 분석해 줘. 이전 게시물과 비교해서 잘된 점과 개선할 점을 구분하고 다음 릴스에 적용할 내용을 제안해 줘.</p></div><textarea hidden readonly id="example-5">첨부한 인사이트를 분석해 줘. 이전 게시물과 비교해서 잘된 점과 개선할 점을 구분하고 다음 릴스에 적용할 내용을 제안해 줘.</textarea></div></section><section id="chapter-11" class="chapter" aria-labelledby="chapter-11-title"><h2 id="chapter-11-title">11. 프로젝트를 꾸준히 활용하는 팁</h2><h3>중요한 기준은 프로젝트 지침에 기록하기</h3>
+<p>대화 중 결정한 디자인이나 편집 기준이 앞으로도 계속 적용되어야 한다면 프로젝트 지침에 추가해 주세요.</p>
+<h3>업무별 대화방의 역할 유지하기</h3>
+<p>대본은 대본 대화방에서, 캡션은 캡션 대화방에서 작업하면 이전 작업을 다시 찾기 편해요.</p>
+<p>다른 대화방에서 결정한 중요한 내용은 필요한 경우 직접 전달해 주세요.</p>
+<h3>운영 방향은 주기적으로 수정하기</h3>
+<p>처음 정한 계정 방향이 정답일 필요는 없어요.</p>
+<p>실제 게시물의 반응과 자신의 취향을 고려하여 운영 기준을 조금씩 발전시켜 보세요.</p>
+<h3>GPT의 답변을 그대로 사용하지 않아도 돼요</h3>
+<p>GPT가 제안한 내용은 하나의 초안이에요.</p>
+<p>나의 경험과 취향을 더하고, 필요한 부분만 선택해서 사용하면 됩니다.</p>
+<h3>인사이트는 실제 데이터로 분석하기</h3>
+<p>GPT 프로젝트를 만들었다고 해서 인스타그램 계정과 자동으로 연동되거나 게시물의 성과를 실시간으로 수집하는 것은 아니에요.</p>
+<p>별도의 연동 기능이 없다면 인사이트 화면이나 기록한 데이터를 직접 제공해야 합니다.</p></section><section id="chapter-12" class="chapter" aria-labelledby="chapter-12-title"><h2 id="chapter-12-title">12. 자주 묻는 질문</h2><details class="faq"><summary>Q. 처음부터 모든 대화방을 만들어야 하나요?</summary><div><p>아니요. 지금 필요한 업무부터 시작하고 필요할 때 대화방을 추가해도 충분합니다.</p></div></details><details class="faq"><summary>Q. 프로젝트 지침은 나중에 수정할 수 있나요?</summary><div><p>네. 계정의 운영 방향이 달라지거나 새로운 기준이 생기면 수정할 수 있습니다.</p></div></details><details class="faq"><summary>Q. 무료 사용자도 활용할 수 있나요?</summary><div><p>ChatGPT 프로젝트는 무료 사용자도 이용할 수 있습니다. 다만 파일 첨부 한도나 사용 가능한 기능은 요금제와 이용 환경에 따라 달라질 수 있습니다.</p></div></details><details class="faq"><summary>Q. 프로젝트 안의 모든 대화를 GPT가 기억하나요?</summary><div><p>프로젝트 내의 대화와 자료를 참고할 수 있지만, 모든 내용을 항상 빠짐없이 기억하거나 불러오는 것은 아닙니다. 메모리 설정과 이용 환경에 따라서도 달라질 수 있어요.</p></div></details><details class="faq"><summary>Q. 인스타그램 외의 업무에도 사용할 수 있나요?</summary><div><p>네. 블로그 운영, 유튜브 기획, 개인 브랜딩, 업무 관리, 공부 등 다양한 목적에 맞게 지침을 수정해서 활용할 수 있습니다.</p></div></details></section><section id="chapter-13" class="chapter" aria-labelledby="chapter-13-title"><h2 id="chapter-13-title">13. 나만의 GPT 기획팀 만들기 — 최종 체크리스트</h2><div class="progress-card"><div><strong id="check-progress">0 / 10 완료</strong><button type="button" id="reset-checks">최종 체크리스트 초기화</button></div><progress id="progress-bar" max="10" value="0"></progress><p>이 기기에 체크 상태를 저장해요.</p></div><div id="final-checks"><ul class="checks">
+<li><label><input type="checkbox" data-check="20"><span>인스타그램 전용 프로젝트 생성</span></label></li>
+<li><label><input type="checkbox" data-check="21"><span>계정 운영 목적 설정</span></label></li>
+<li><label><input type="checkbox" data-check="22"><span>주요 콘텐츠 주제 정리</span></label></li>
+<li><label><input type="checkbox" data-check="23"><span>프로젝트 운영 지침 입력</span></label></li>
+<li><label><input type="checkbox" data-check="24"><span>업무별 대화방 생성</span></label></li>
+<li><label><input type="checkbox" data-check="25"><span>대화방별 초기 프롬프트 입력</span></label></li>
+<li><label><input type="checkbox" data-check="26"><span>기존 피드 및 참고 자료 추가</span></label></li>
+<li><label><input type="checkbox" data-check="27"><span>첫 콘텐츠 기획</span></label></li>
+<li><label><input type="checkbox" data-check="28"><span>게시 후 인사이트 기록</span></label></li>
+<li><label><input type="checkbox" data-check="29"><span>운영 지침 업데이트</span></label></li>
+</ul></div></section><section id="chapter-14" class="chapter" aria-labelledby="chapter-14-title"><h2 id="chapter-14-title">마치며</h2><p>혼자 인스타그램을 운영한다고 해서 모든 것을 혼자 고민할 필요는 없더라고요.</p>
+<p>GPT가 제 취향을 대신 결정하거나 콘텐츠를 대신 만들어주는 것은 아니지만, 머릿속에 흩어진 생각을 정리하고 실행할 수 있도록 도와주는 좋은 작업 파트너가 되어주고 있어요.</p>
+<p>처음부터 완벽한 기획팀을 만들기보다는 나에게 필요한 업무부터 하나씩 시작해 보세요.</p>
+<p>나만의 방식으로 조금씩 채워가는 인스타그램 운영 기록.</p>
+<p>오늘도, 아직 완성되지 않은 취향을 기록합니다.</p>
+<p>취향서랍</p>
+<p>Instagram | @today.unfinished</p></section></article></div>
+<footer><p>© 취향서랍 @today.unfinished</p>
+<p>본 자료는 개인적인 ChatGPT 활용 경험을 바탕으로 제작한 가이드입니다. 서비스의 기능과 화면 구성은 업데이트 및 이용 환경에 따라 달라질 수 있습니다.</p><a class="back" href="#top">맨 위로</a></footer></main><div role="status" id="toast" aria-live="polite"></div><script>(()=>{"use strict";let timer;const toast=document.getElementById("toast");function notify(m){clearTimeout(timer);toast.textContent=m;toast.classList.add("show");timer=setTimeout(()=>toast.classList.remove("show"),2200)}
+async function copy(btn){let s=document.getElementById(btn.dataset.copy).value;try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(s);else{const field=document.createElement("textarea");field.value=s;field.setAttribute("readonly","");field.style.position="fixed";field.style.left="-10000px";document.body.appendChild(field);field.select();const ok=document.execCommand("copy");field.remove();if(!ok)throw Error("copy");}const old=btn.textContent;btn.textContent="복사 완료";notify("프롬프트를 복사했어요.");setTimeout(()=>btn.textContent=old,1700)}catch{notify("텍스트를 길게 눌러 복사해 주세요.");}}
+document.querySelectorAll("button[data-copy]").forEach(b=>b.addEventListener("click",()=>copy(b)));
+const checks=[...document.querySelectorAll("input[data-check]")],finalChecks=[...document.querySelectorAll("#final-checks input")],key="today-unfinished-gpt-guide-checks-v1";let saved={};try{saved=JSON.parse(localStorage.getItem(key)||"{}")||{}}catch{}
+function update(){const n=finalChecks.filter(c=>c.checked).length;document.getElementById("check-progress").textContent=n+" / "+finalChecks.length+" 완료";document.getElementById("progress-bar").value=n;try{localStorage.setItem(key,JSON.stringify(saved))}catch{}}
+checks.forEach(c=>{c.checked=!!saved[c.dataset.check];c.addEventListener("change",()=>{saved[c.dataset.check]=c.checked;update()})});document.getElementById("reset-checks").addEventListener("click",()=>{finalChecks.forEach(c=>{c.checked=false;delete saved[c.dataset.check]});update();notify("최종 체크리스트를 초기화했어요.")});update();
+document.querySelectorAll(".mobile-toc nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector(".mobile-toc").open=false));
+function progress(){const total=document.documentElement.scrollHeight-innerHeight;document.getElementById("reading-progress").style.width=(total>0?Math.min(100,Math.max(0,scrollY/total*100)):100)+"%";let current="";document.querySelectorAll(".chapter").forEach(s=>{if(s.getBoundingClientRect().top<=130)current=s.id});document.querySelectorAll(".sidebar nav a").forEach(a=>{const active=a.getAttribute("href")==="#"+current;a.classList.toggle("active",active);if(active)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current")})}addEventListener("scroll",progress,{passive:true});addEventListener("resize",progress);document.querySelectorAll("details").forEach(d=>d.addEventListener("toggle",progress));progress();
+})();
+</script></body></html>
